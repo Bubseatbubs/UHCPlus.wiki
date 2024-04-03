@@ -1,0 +1,21 @@
+# Creating Augments
+1. Go to the UHC+ Dev Sheet.
+2. Add your augment to the sheet. Use an ID that is currently not in use. Note that gold augments begin at 0, silver augments begin at 100, and prismatic augments begin at 200.
+3. Create your effect in `augments/effects/[tier]`. If your augment uses multiple functions, create a folder that contains all of your functions. The initialize function should be called `augments/effects/[tier]/[augment name]` (example: “Birds of a Feather,” which gives Wild Feathers at the start of the game, is located at `augments/effects/gold/birdsofafeather`)
+    - Refer to the ID within uhcp_augment to target players with the augment. For example, `@a[score={uhcp_augment=10}]` to refer to anyone who selected an augment with the ID of `10`.
+    - Avoid adding much, if anything, to the tick function. There are likely more efficient ways to constantly check, such as with advancements.
+    - Augments that have a timed effect (“At 30 minutes, gain…”) should be added to `uhcp:timer/timer`. Use the [Tick Calculator](https://mapmaking.fr/tick) to convert time to ticks. Example: `execute if score %time uhcp_game_time matches 9600 as @a[scores={uhcp_augment=18}] run function uhcp:augments/effects/gold/latelooter/haste`
+4. Now, you must add your augment into the loot table so that is selectable. Go to `loot_tables/augments/sample_augment.json`. Copy this and export into [Misode](misode.github.io) or [MCStacker](mcstacker.net).
+    - Alter the set_name function to the augment’s name. Change the color to be the same as the augment tier. [Gray = Silver, Gold = Gold, Aqua = Prismatic]
+    - Alter the set_lore function to the augment’s description. If you are using Misode, it will show how the lore will look in game. Formatting:
+        - **Gray** – Default color.
+        - **White** – Item names.
+        - **Yellow** - Potion effects.
+        - **Blue** – Entities.
+        - **Dark Purple** – Enchantments.
+        - **Dark Red** – Warnings.
+        - **Light Purple** – Other special, important effects. Used subjectively.
+    - Alter the set_custom_data function so that augment equals the augment’s ID. Keep everything else the same. Example: Netherborn’s custom data is: `{uhcp_augmentselect:1b,augment:214s}`.
+5. If the augment has an effect when the game begins, add it to `uhcp:augments/effects/init`. Example: `execute if score @s uhcp_augment matches 212 run function uhcp:augments/effects/prismatic/laststand`
+6. Add the augment to the `uhcp:augments/announce`. Example: `execute as @a if score @s uhcp_augment matches 104 run tellraw @a[tag=UHCP_AugmentAnnounce,limit=1] [{"selector":"@s","color":"blue"},{"text":" selected","color":"white"},{"text":" Magician","color":"gold"},{"text":"!","color":"white"}]`
+7. Test the augment in game. Run `/function uhcp:start`, then run `/function uhcp:augments/init` until you get your augment and see if it works!
