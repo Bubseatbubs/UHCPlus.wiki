@@ -1,1 +1,1 @@
-Welcome to the UHCPlus wiki!
+The UHCPlus Wiki focuses on documentation, allowing for developers to grasp how the system works.
