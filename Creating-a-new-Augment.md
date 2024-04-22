@@ -9,12 +9,12 @@
     - Avoid adding much, if anything, to the tick function. There are likely more efficient ways to constantly check, such as with advancements.
 
 ### Useful functions
-There are already many functions that check for certain effects. Read over this area to check whether your effect can (or should) be added to one of these checks.
-    - Augments that have a timed effect (“At 30 minutes, gain…”) should be added to `uhcp:timer/timer`. **DO NOT ADD TO `uhcp:tick`**. Use the [Tick Calculator](https://mapmaking.fr/tick) to convert time to ticks. Example: `execute if score %time uhcp_game_time matches 9600 as @a[scores={uhcp_augment=18}] run function uhcp:augments/effects/gold/latelooter/haste`
-    - Augments that check for when you hurt an entity should be checked at `uhcp:augments/effects/hurt_entity`.
-    - Augments that check for when you kill an entity should be checked at `uhcp:augments/effects/killed_entity`.
-    - Augments that check for when you kill a hostile entity should be checked at `uhcp:augments/effects/killed_hostile_entity`.
-    - Augments that check for when you kill an player should be checked at `uhcp:augments/effects/killed_player`.
+3a. There are already many functions that check for certain effects. Read over this area to check whether your effect can (or should) be added to one of these checks.
+- Augments that have a timed effect (“At 30 minutes, gain…” or "Every 5 minutes, gain...") should be added to `uhcp:timer/timer`. DO NOT ADD TO `uhcp:tick`. Use the [Tick Calculator](https://mapmaking.fr/tick) to convert time to ticks. Example: `execute if score %time uhcp_game_time matches 9600 as @a[scores={uhcp_augment=18}] run function uhcp:augments/effects/gold/latelooter/haste`
+- Augments that check for when you hurt an entity should be checked at `uhcp:augments/effects/hurt_entity`.
+- Augments that check for when you kill an entity should be checked at `uhcp:augments/effects/killed_entity`.
+- Augments that check for when you kill a hostile entity should be checked at `uhcp:augments/effects/killed_hostile_entity`.
+### - Augments that check for when you kill an player should be checked at `uhcp:augments/effects/killed_player`.
 
 ## Loot Table
 4. Now, you must add your augment into the loot table so that is selectable. Go to `loot_tables/augments/sample_augment.json`. Copy this and import it into [Misode](misode.github.io) or [MCStacker](mcstacker.net).
