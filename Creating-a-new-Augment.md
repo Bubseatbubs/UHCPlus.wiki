@@ -10,7 +10,7 @@
     - Augments that have a timed effect (“At 30 minutes, gain…”) should be added to `uhcp:timer/timer`. Use the [Tick Calculator](https://mapmaking.fr/tick) to convert time to ticks. Example: `execute if score %time uhcp_game_time matches 9600 as @a[scores={uhcp_augment=18}] run function uhcp:augments/effects/gold/latelooter/haste`
 
 ## Loot Table
-4. Now, you must add your augment into the loot table so that is selectable. Go to `loot_tables/augments/sample_augment.json`. Copy this and export into [Misode](misode.github.io) or [MCStacker](mcstacker.net).
+4. Now, you must add your augment into the loot table so that is selectable. Go to `loot_tables/augments/sample_augment.json`. Copy this and import it into [Misode](misode.github.io) or [MCStacker](mcstacker.net).
     - Alter the set_name function to the augment’s name. Change the color to be the same as the augment tier. [Gray = Silver, Gold = Gold, Aqua = Prismatic]
     - Alter the set_lore function to the augment’s description. If you are using Misode, it will show how the lore will look in game. Formatting:
         - **Gray** – Default color.
