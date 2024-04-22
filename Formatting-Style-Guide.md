@@ -23,7 +23,7 @@ be formatted to be prepended with “%” at the start. Examples:
 - `%border` in `uhcp_game_display`
 
 # Tags
-Tags are similar to Scoreboard objectives for formatting, but are instead prepended with “UHCP” rather than “uhcp”.
+Tags are similar to Scoreboard objectives for formatting, but are instead prepended with “UHCP” rather than “uhcp”. Tags should be formatted in Pascal Case.
 Examples include:
 - `UHCP_BeeTarget`
 - `UHCP_IsTeleporting`
