@@ -15,6 +15,7 @@ Before creating any additional folders, ensure that there isn’t a folder that 
 - `left`: Manages players that leave and then rejoin the game to ensure that all `uhcp_game_time` logic works on the player, among other things.
 - `load`: Functions related to `load.mcfunction`.
 - `lobby`: Covers everything relating to the lobby.
+- `mine`: When players mine ores that autosmelt, they gain XP that they would gain if they were to smelt the item.
 - `pvp`: Covers the player grace period.
 - `relics`: Covers everything relating to Relics (check the UHC+ Dev Sheet to see a full list)
 - `reset`: Handles game reset logic (different from game end logic). Contains functions relating to `reset.mcfunction`.
