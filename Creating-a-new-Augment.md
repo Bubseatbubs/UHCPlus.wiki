@@ -21,6 +21,7 @@
         - **Dark Red** – Warnings.
         - **Light Purple** – Other special, important effects. Used subjectively.
     - Alter the set_custom_data function so that augment equals the augment’s ID. Keep everything else the same. Example: Netherborn’s custom data is: `{uhcp_augmentselect:1b,augment:214s}`.
+    - Within the "conditions" area, find the line `"minecraft:custom_data": "{augment:-1s}"`. Alter the augment number to be the same as the augment's ID. This will prevent the augment from appearing more than once when players roll for augments. Example: Netherborn would read: `"minecraft:custom_data": "{augment:214s}"`
 
 ## Remaining Functions
 5. If the augment has an effect when the game begins, add it to `uhcp:augments/effects/init`. Example: `execute if score @s uhcp_augment matches 212 run function uhcp:augments/effects/prismatic/laststand`
