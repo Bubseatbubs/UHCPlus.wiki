@@ -14,7 +14,7 @@
 - Augments that check for when you hurt an entity should be checked at `uhcp:augments/effects/hurt_entity`.
 - Augments that check for when you kill an entity should be checked at `uhcp:augments/effects/killed_entity`.
 - Augments that check for when you kill a hostile entity should be checked at `uhcp:augments/effects/killed_hostile_entity`.
-### - Augments that check for when you kill an player should be checked at `uhcp:augments/effects/killed_player`.
+- Augments that check for when you kill an player should be checked at `uhcp:augments/effects/killed_player`.
 
 ## Loot Table
 4. Now, you must add your augment into the loot table so that is selectable. Go to `loot_tables/augments/sample_augment.json`. Copy this and import it into [Misode](misode.github.io) or [MCStacker](mcstacker.net).
