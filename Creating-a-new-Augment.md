@@ -18,17 +18,17 @@ There are already many functions that check for certain effects. Read over this 
 
 ## Loot Table
 Now, you must add your augment into the loot table so that is selectable. Go to `loot_tables/augments/sample_augment.json`. Copy this and import it into [Misode](misode.github.io) or [MCStacker](mcstacker.net).
-    - Alter the set_name function to the augment’s name. Change the color to be the same as the augment tier. [Gray = Silver, Gold = Gold, Aqua = Prismatic]
-    - Alter the set_lore function to the augment’s description. If you are using Misode, it will show how the lore will look in game. Formatting:
-        - **Gray** – Default color.
-        - **White** – Item names.
-        - **Yellow** - Potion effects.
-        - **Blue** – Entities.
-        - **Dark Purple** – Enchantments.
-        - **Dark Red** – Warnings.
-        - **Light Purple** – Other special, important effects. Used subjectively.
-    - Alter the set_custom_data function so that augment equals the augment’s ID. Keep everything else the same. Example: Netherborn’s custom data is: `{uhcp_augmentselect:1b,augment:214s}`.
-    - Within the "conditions" area, find the line `"minecraft:custom_data": "{augment:-1s}"`. Alter the augment number to be the same as the augment's ID. This will prevent the augment from appearing more than once when players roll for augments. Example: Netherborn would read: `"minecraft:custom_data": "{augment:214s}"`
+- Alter the set_name function to the augment’s name. Change the color to be the same as the augment tier. [Gray = Silver, Gold = Gold, Aqua = Prismatic]
+- Alter the set_lore function to the augment’s description. If you are using Misode, it will show how the lore will look in game. Formatting:
+    - **Gray** – Default color.
+    - **White** – Item names.
+    - **Yellow** - Potion effects.
+    - **Blue** – Entities.
+    - **Dark Purple** – Enchantments.
+    - **Dark Red** – Warnings.
+    - **Light Purple** – Other special, important effects. Used subjectively.
+- Alter the set_custom_data function so that augment equals the augment’s ID. Keep everything else the same. Example: Netherborn’s custom data is: `{uhcp_augmentselect:1b,augment:214s}`.
+- Within the "conditions" area, find the line `"minecraft:custom_data": "{augment:-1s}"`. Alter the augment number to be the same as the augment's ID. This will prevent the augment from appearing more than once when players roll for augments. Example: Netherborn would read: `"minecraft:custom_data": "{augment:214s}"`
 
 ## Remaining Functions
 - If the augment has an effect when the game begins, add it to `uhcp:augments/effects/init`. Example: `execute if score @s uhcp_augment matches 212 run function uhcp:augments/effects/prismatic/laststand`
