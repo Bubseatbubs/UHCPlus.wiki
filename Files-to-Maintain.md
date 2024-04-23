@@ -9,7 +9,7 @@ Adding new content to the datapack will more often than not require a change som
 - Add new scoreboards to `uhcp:load`. Follow the formatting style guide for how they should look.
 - Whenever a new setting is added, ensure that it has a default value. This can be done within `uhcp:load` and `uhcp:load/scores`, which handle specifying the default value for a setting.
 - Some settings scores are retained in `uhcp:start` to be restored in the case of a reset. Relevant scores are reset directly in `uhcp:reset`.
-- Other things that should be initialized in `uhcp:load` include teams, bossbars, and respective formatting displays for teams, scoreboards, and bossbars that **do not** change over the course of the game.
+- Other things that should be initialized in `uhcp:load` include teams, bossbars, and respective formatting displays for teams, scoreboards, and bossbars that ***do not*** change over the course of the game.
 - Whenever any custom recipe is added that is usable by any player at the start of the game, update the file `advancement/base_recipes` to include the new recipe.
 - Whenever any tag is added to a player that should NOT be persistent between games, and is not removed immediately within the function it is added within, it should be removed in the function `uhcp:reset`, as well as `uhcp:left/lobby`.
 - Similarly, any scoreboard value that is changed for a player must be reset in `uhcp:reset` and `uhcp:left/lobby`. If you change an objective that is already reset, then there is no need to add it to the reset function.
