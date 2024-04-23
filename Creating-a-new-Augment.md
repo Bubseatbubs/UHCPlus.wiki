@@ -5,8 +5,8 @@
 
 ## Implementation
 Create your effect in `augments/effects/[tier]`. If your augment uses multiple functions, create a folder that contains all of your functions. The initialize function should be called `augments/effects/[tier]/[augment name]` (example: “Birds of a Feather,” which gives Wild Feathers at the start of the game, is located at `augments/effects/gold/birdsofafeather`).
-    - Refer to the ID within uhcp_augment to target players with the augment. For example, `@a[score={uhcp_augment=10}]` to refer to anyone who selected an augment with the ID of `10`.
-    - Avoid adding much, if anything, to the tick function. There are likely more efficient ways to constantly check, such as with advancements.
+- Refer to the ID within uhcp_augment to target players with the augment. For example, `@a[score={uhcp_augment=10}]` to refer to anyone who selected an augment with the ID of `10`.
+- Avoid adding much, if anything, to the tick function. There are likely more efficient ways to constantly check, such as with advancements.
 
 ### Useful functions
 There are already many functions that check for certain effects. Read over this area to check whether your effect can (or should) be added to one of these checks.
