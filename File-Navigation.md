@@ -9,7 +9,7 @@ Before creating any additional folders, ensure that there isn’t a folder that 
 - `day`: Covers everything related to changing the game to daytime after a set period of time.
 - `dimensions`: Handles the dimensions closing.
 - `end`: Handles the game end logic. Contains functions relating to `end.mcfunction`.
-- `entity`: Manages entities (updating all the summoned entities)  and items (such as checking players right-clicking)
+- `entity`: Manages entities (updating all the summoned entities)  and items (such as checking players right-clicking).
 - `kill`: Handles the base player kill and player death logic.
 - `lava`: Handles the rising lava.
 - `left`: Manages players that leave and then rejoin the game to ensure that all `uhcp_game_time` logic works on the player, among other things.
