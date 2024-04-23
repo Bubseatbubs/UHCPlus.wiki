@@ -1,6 +1,6 @@
 ## Pre-Implementation
-- Go to the (UHC+ Dev Sheet)[https://docs.google.com/spreadsheets/d/1EZBzqX3FB3elUAF-4Ocw-vuc4CkP7Slby_ZEWI4_BNk/edit#gid=0].
-- Add your augment to the sheet. Use an ID that is currently not in use. Note that gold augments begin at 0, silver augments begin at 100, and prismatic augments begin at 200.
+- Go to the [UHC+ Dev Sheet](https://docs.google.com/spreadsheets/d/1EZBzqX3FB3elUAF-4Ocw-vuc4CkP7Slby_ZEWI4_BNk).
+- Add your augment to the sheet. Use an ID that is currently not in use. Note that gold augments begin at 0, silver augments begin at 100, and prismatic augments begin at 200. Ensure that you've added your augment to the correct sheet. All sheets can be found at the bottom.
 ![Image of UHC+ Dev Sheet](https://github.com/Bubseatbubs/UHCPlus/assets/28826021/eed2b63b-bc87-4240-b90f-8ba60be21142)
 
 ## Implementation
