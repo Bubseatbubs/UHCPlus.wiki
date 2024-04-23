@@ -3,6 +3,7 @@ When Minecraft updates and adds new content, several parts of the datapack that 
 - Ensure that all custom tags have been updated to the current version, as new blocks, entities, items, and other features will be added to Minecraft.
 - Similarly, all vanilla loot tables that have been modified by the datapack to remove Enchanted Golden Apples (or add some kind of loot) should be updated to still reflect the current Minecraft version.
 - While not updating as frequently, the vanilla worldgen changes should be looked at from time to time.
+- Whenever data formats of entities or blocks change, affected structure files will need to be updated.
 
 # Files to Update
 Adding new content to the datapack will more often than not require a change somewhere else in the datapack. The following list specifies some files that will need updated, and what to update:
