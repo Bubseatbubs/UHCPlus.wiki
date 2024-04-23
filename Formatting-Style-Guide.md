@@ -24,8 +24,10 @@ be formatted to be prepended with “%” at the start. Examples:
 - `%border` in `uhcp_game_display`
 
 ## Settings
-All settings should be added to uhcp_settings. The current value should be formatted as above (`%pvp` in `uhcp_settings`), while the default, initialized value should be the same as the current value, but with `_def` appended to the end (`%pvp_def` in `uhcp_settings`).
-- Retained settings (set in `uhcp:start`) are appended with `_retain`.
+All settings should be added to uhcp_settings.
+- The current value should be formatted as above (`%pvp` in `uhcp_settings`).
+- The default, initialized value should be the same as the current value, but with `_def` appended to the end (`%pvp_def` in `uhcp_settings`).
+- Retained settings (set in `uhcp:start`) are appended with `_retain` (`%pvp_retain` in `uhcp_settings`).
 
 # Tags
 Tags are similar to Scoreboard objectives for formatting, but are instead prepended with “UHCP” rather than “uhcp”. Tags should be formatted in Pascal Case.
