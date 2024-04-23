@@ -15,6 +15,7 @@ objective. The following categories are:
 - `titans` – Used for all objectives relating to titans. Examples include `uhcp_titans_timer`, `uhcp_titans_ID`.
 - `top` – Used for the top system.
 
+## Player Names
 Conversely, scoreboard dummy players that are used to keep track of specific values without tying to a specific player should
 be formatted to be prepended with “%” at the start. Examples:
 - `%tier` in `uhcp_aug_tier`
