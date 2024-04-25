@@ -1,9 +1,37 @@
 # When New Versions Come Out
 When Minecraft updates and adds new content, several parts of the datapack that contain specific blocks will be out of date. Update the following files whenever Minecraft updates:
 - Ensure that all custom tags have been updated to the current version, as new blocks, entities, items, and other features will be added to Minecraft.
+    - This is especially important for `all_blocks.json`, `titan_can_break.json`, `no_hitbox_blocks.json`, and `non_solid_blocks.json`.
+    - `arachne_can_break.json` should always include everything that `titan_can_break.json` includes, except for `minecraft:cobweb`.
 - Similarly, all vanilla loot tables that have been modified by the datapack to remove Enchanted Golden Apples (or add some kind of loot) should be updated to still reflect the current Minecraft version.
 - While not updating as frequently, the vanilla worldgen changes should be looked at from time to time.
 - Whenever data formats of entities or blocks change, affected structure files will need to be updated.
+
+## List of Blocks to remove from `titan_can_break.json`:
+Make sure that the following blocks are **NOT PRESENT** in `titan_can_break.json` when it is updated.
+   `"minecraft:air",
+    "minecraft:cave_air",
+    "minecraft:void_air",
+    "minecraft:barrier",
+    "minecraft:bedrock",
+    "minecraft:end_portal",
+    "minecraft:end_portal_frame",
+    "minecraft:fire",
+    "minecraft:soul_fire",
+    "minecraft:end_gateway",
+    "minecraft:command_block",
+    "minecraft:repeating_command_block",
+    "minecraft:chain_command_block",
+    "minecraft:structure_block",
+    "minecraft:jigsaw",
+    "minecraft:moving_piston",
+    "minecraft:light",
+    "minecraft:nether_portal",
+    "minecraft:reinforced_deepslate",
+    "minecraft:obsidian",
+    "minecraft:snow",
+    "minecraft:water",
+    "minecraft:lava"`
 
 # Files to Update
 Adding new content to the datapack will more often than not require a change somewhere else in the datapack. The following list specifies some files that will need updated, and what to update:
