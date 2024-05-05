@@ -35,6 +35,7 @@ Make sure that the following blocks are **NOT PRESENT** in `titan_can_break.json
 
 # Files to Update
 Adding new content to the datapack will more often than not require a change somewhere else in the datapack. The following list specifies some files that will need updated, and what to update:
+- **Please use `uhcp:time` for when you genuinely require something to run every tick. `uhcp:time` only begins running once the game has begun. The only exception would be if your effect needs to run at all times, even when the game has not started yet.
 - Add new scoreboards to `uhcp:load`. Follow the formatting style guide for how they should look.
 - Whenever a new setting is added, ensure that it has a default value. This can be done within `uhcp:load` and `uhcp:load/scores`, which handle specifying the default value for a setting.
 - Some settings scores are retained in `uhcp:start` to be restored in the case of a reset. Relevant scores are reset directly in `uhcp:reset`.
