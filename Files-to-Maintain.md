@@ -7,7 +7,7 @@ When Minecraft updates and adds new content, several parts of the datapack that 
 - While not updating as frequently, the vanilla worldgen changes should be looked at from time to time.
 - Whenever data formats of entities or blocks change, affected structure files will need to be updated.
 
-## List of Blocks to remove from `x_can_break.json` files:
+## List of Blocks to remove from Block Tags files:
 Make sure that the following blocks are **NOT PRESENT** in `breakable.json` when it is updated. `breakable.json` is used for all blocks that can be replaced/broken by various effects.
    `"minecraft:barrier",
     "minecraft:bedrock",
