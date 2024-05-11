@@ -7,8 +7,21 @@ When Minecraft updates and adds new content, several parts of the datapack that 
 - While not updating as frequently, the vanilla worldgen changes should be looked at from time to time.
 - Whenever data formats of entities or blocks change, affected structure files will need to be updated.
 
-## List of Blocks to remove from `titan_can_break.json`:
-Make sure that the following blocks are **NOT PRESENT** in `titan_can_break.json` when it is updated.
+## List of Blocks to remove from `x_can_break.json` files:
+Make sure that the following blocks are **NOT PRESENT** in `breakable.json` when it is updated. `breakable.json` is used for all blocks that can be replaced/broken by various effects.
+   `"minecraft:barrier",
+    "minecraft:bedrock",
+    "minecraft:end_portal",
+    "minecraft:end_portal_frame",
+    "minecraft:end_gateway",
+    "minecraft:command_block",
+    "minecraft:repeating_command_block",
+    "minecraft:chain_command_block",
+    "minecraft:structure_block",
+    "minecraft:jigsaw",
+    "minecraft:reinforced_deepslate"`
+
+Make sure that the following blocks are **NOT PRESENT** in `titan_can_break.json` when it is updated. `titan_can_break.json` is used for blocks that Titans can break. `arachne_can_break.json` should always include everything that `titan_can_break.json` includes, except for `minecraft:cobweb`.
    `"minecraft:air",
     "minecraft:cave_air",
     "minecraft:void_air",
@@ -26,7 +39,6 @@ Make sure that the following blocks are **NOT PRESENT** in `titan_can_break.json
     "minecraft:jigsaw",
     "minecraft:moving_piston",
     "minecraft:light",
-    "minecraft:nether_portal",
     "minecraft:reinforced_deepslate",
     "minecraft:obsidian",
     "minecraft:snow",
