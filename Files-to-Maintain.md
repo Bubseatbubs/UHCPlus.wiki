@@ -36,6 +36,7 @@ Make sure that the following blocks are **NOT PRESENT** in `titan_can_break.json
     "minecraft:repeating_command_block",
     "minecraft:chain_command_block",
     "minecraft:structure_block",
+    "minecraft:structure_void",
     "minecraft:jigsaw",
     "minecraft:moving_piston",
     "minecraft:light",
