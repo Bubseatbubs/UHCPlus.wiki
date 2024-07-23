@@ -35,4 +35,4 @@ Now, you must add your augment into the loot table so that is selectable. Go to 
 - Add the augment to the `uhcp:augments/announce`. Example: `execute as @a if score @s uhcp_augment matches 104 run tellraw @a[tag=UHCP_AugmentAnnounce,limit=1] [{"selector":"@s","color":"blue"},{"text":" selected","color":"white"},{"text":" Magician","color":"gold"},{"text":"!","color":"white"}]`
 - Test the augment in game. Run `/function uhcp:start` until you roll your augment, then see if it works!
     - Alternatively, set your `uhcp_augment` score to the matching ID **AFTER** selecting an augment.
-    - Optionally run `/function uhcp:reset` between each `/function uhcp:start`. Settings begin to break after running `/function uhcp:start` multiple times in succession.
+    - Settings begin to break after running `/function uhcp:start` multiple times in succession. To avoid this, occasionally reset settings or run `/function uhcp:reset` between each start.
