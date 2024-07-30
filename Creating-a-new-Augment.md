@@ -32,7 +32,7 @@ Now, you must add your augment into the loot table so that is selectable. Go to 
 
 ## Remaining Functions
 - If the augment has an effect when the game begins, add it to `uhcp:augments/effects/init`. Example: `execute if score @s uhcp_augment matches 212 run function uhcp:augments/effects/prismatic/laststand`
-- Add the augment to the `uhcp:augments/announce`. Example: `execute as @a if score @s uhcp_augment matches 104 run tellraw @a[tag=UHCP_AugmentAnnounce,limit=1] [{"selector":"@s","color":"blue"},{"text":" selected","color":"white"},{"text":" Magician","color":"gold"},{"text":"!","color":"white"}]`
-- Test the augment in game. Run `/function uhcp:start` until you roll your augment, then see if it works!
+- Add the augment to the respective `uhcp:augments/announce` function. Example: `execute as @a if score @s uhcp_augment matches 104 run tellraw @a[tag=UHCP_AugmentAnnounce,limit=1] [{"selector":"@s","color":"blue"},{"text":" selected","color":"white"},{"text":" Magician","color":"gold"},{"text":"!","color":"white"}]`
+- Test the augment in game. Select the proper augment tier in the settings, then run `/function uhcp:start`. Afterwards, run `/function uhcp:augments/test_roll` until you roll your augment. See if it works!
     - Alternatively, set your `uhcp_augment` score to the matching ID **AFTER** selecting an augment.
-    - Settings begin to break after running `/function uhcp:start` multiple times in succession. To avoid this, occasionally reset settings or run `/function uhcp:reset` between each start.
+    - Settings begin to break after running `/function uhcp:start` multiple times in succession. To avoid this, run `/function uhcp:reset` between each start.
